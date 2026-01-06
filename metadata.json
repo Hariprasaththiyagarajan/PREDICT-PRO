@@ -1,0 +1,5 @@
+{
+  "name": "PurchasePredict Pro",
+  "description": "An advanced customer purchase prediction dashboard using KNN and Logistic Regression. Features include real-time ML visualization, color customization, and AI-generated insight reports.",
+  "requestFramePermissions": []
+}
